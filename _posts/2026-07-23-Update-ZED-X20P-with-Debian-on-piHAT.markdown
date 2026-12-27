@@ -2,7 +2,7 @@
 layout: post
 title:  Update ZED-X20P with Debian on piHAT
 date:   2026-07-23 12:32:00 CET
-last_modified_at: 2026-07-27 21:20:00 CET
+last_modified_at: 2026-12-27 14:20:00 CET
 categories: u-blox GNSS
 ---
 
@@ -116,6 +116,8 @@ UBX-MON-VER:
 </pre>
 
 And what you can see here GLONASS is also available, at least in my geographic region. 
+
+In the meantime I changed to firmware version HPG 2.12 with this image file ```UBX_20_HPG212.5c1b96e8ee887898483da8b094ad196c.bin```
 
 My [ZED-X20P](/2026/03/09/u-blox_ZED-X20P.html){:target="_blank"} from sparkfun in action. 
 
