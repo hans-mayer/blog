@@ -26,7 +26,7 @@ With Android 17 (API 37), Local Network Protection enforces a per-app block on l
 
 ### Solution ###
 
-Go to Settings -> Apps -> Email -> Permissions -> Nearby devices and set it to `Allow`. Local connections to 192.168.x.x are restored immediately and synchronization resumes normally.
+Go to `Settings -> Apps -> Email -> Permissions -> Nearby devices` and set it to `Allow`. Local connections to 192.168.x.x are restored immediately and synchronization resumes normally.
 
 
 
