@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  Samsung Email on Android
+title:  Samsung Email on Android 17
 date:   2026-12-30 19:07:00 CET
 last_modified_at: 2026-12-31 13:20:00 CET
 lang: en
