@@ -2,6 +2,7 @@
 layout: post
 title:  Samsung Email on Android
 date:   2026-12-30 19:07:00 CET
+last_modified_at: 2026-12-31 13:20:00 CET
 lang: en
 categories: Android
 ---
@@ -14,18 +15,18 @@ On a Samsung Galaxy S25 (Android 17, API 37, One UI 9.0), the pre-installed Sams
 
 ### Diagnosis ###
 
-- A server-side tcpdump on the mail server shows general Wi-Fi traffic to and from the S25, but no TCP SYN packets to port 10993.
+- A server-side `tcpdump` on the mail server shows general Wi-Fi traffic to and from the S25, but no TCP SYN packets to port 10993.
 - The behavior looks like a local firewall on the smartphone, as the packets never leave the Wi-Fi interface.
 
 ### Root Cause ###
 
-With Android 17 (API 37), Local Network Protection enforces a per-app block on local address ranges (RFC1918, Link-Local, mDNS). Apps targeting the corresponding targetSdk require the ACCESS_LOCAL_NETWORK permission, which is grouped under NEARBY_DEVICES ("Nearby devices").
+With Android 17 (API 37), Local Network Protection enforces a per-app block on local address ranges (RFC1918, Link-Local, mDNS). Apps targeting the corresponding targetSdk require the `ACCESS_LOCAL_NETWORK` permission, which is grouped under `NEARBY_DEVICES` ("Nearby devices").
 - Exceptions: Only system-level paths such as local DNS (UDP/TCP 53) are generally exempt; standard ports like HTTP (80) or IMAPS (993/10993) are not whitelisted globally.
 - Background: Designed to prevent local device fingerprinting (LAN scans without location permission) and unauthorized access to weakly secured internal services.
 
 ### Solution ###
 
-Go to Settings - Apps - Email - Permissions - Nearby devices and set it to Allow. Local connections to 192.168.x.x are restored immediately and synchronization resumes normally.
+Go to Settings -> Apps -> Email -> Permissions -> Nearby devices and set it to `Allow`. Local connections to 192.168.x.x are restored immediately and synchronization resumes normally.
 
 
 
