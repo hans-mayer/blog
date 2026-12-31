@@ -7,9 +7,9 @@ lang: en
 categories: Android
 ---
 
- Technical Note: Samsung Email on Android 17 / One UI 9.0 Losing LAN Access
+## Technical Note: Samsung Email on Android 17 / One UI 9.0 Losing LAN Access ##
 
-## Symptom ##
+### Symptom ###
 
 On a Samsung Galaxy S25 (Android 17, API 37, One UI 9.0), the pre-installed Samsung Email app stops synchronizing with a local IMAP server on the same RFC1918 network (e.g., Dovecot on 192.168.241.9:10993). Inside the app, only the loading bar keeps running; attempting to change the server settings results in a generic connection failure message. Other devices on the LAN (including older Android / One UI versions such as an S22) continue to work normally.
 
