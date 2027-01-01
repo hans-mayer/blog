@@ -27,14 +27,13 @@ Meeresniveau: 235 m ü. A.
       * [Anzahl der Frosttage pro Monat](#anzahl-der-frosttage-pro-monat)
       * [Insgesamt gab es 10 Tropennächte](#insgesamt-gab-es-10-tropennächte)
       * [Insgesamt gab es 38 Hitzetage](#insgesamt-gab-es-38-hitzetage)
-      * [Anzahl der Hitzetage mit über 30 Grad pro Monat](#anzahl-der-hitzetage-mit-über-30-grad-pro-monat)
+      * [38 Hitzetage mit über 30 Grad pro Monat](#38-hitzetage-mit-über-30-grad-pro-monat)
       * [Längste Periode an Hitzetagen](#längste-periode-an-hitzetagen)
       * [Wüstentage](#wüstentage)
       * [Längste Periode an Wüstentagen](#längste-periode-an-wüstentagen)
       * [Monatsübersicht 2025](#monatsübersicht-2025)
       * [Jahreszusammenfassung 2025](#jahreszusammenfassung-2025)
    * [<span> Niederschläge </span>](#-niederschläge-)
-
 
 ## <span style="color:blue"> Temperatur </span>
 
