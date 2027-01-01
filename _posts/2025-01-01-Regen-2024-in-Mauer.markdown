@@ -29,5 +29,5 @@ Meeresniveau: 235 m ü. A.
 | &nbsp;&nbsp;2024-10&nbsp;&nbsp; | &nbsp;&nbsp;40.5&nbsp;&nbsp;  |
 | &nbsp;&nbsp;2024-11&nbsp;&nbsp; | &nbsp;&nbsp;12.0&nbsp;&nbsp;  |
 | &nbsp;&nbsp;2024-12&nbsp;&nbsp; | &nbsp;&nbsp;25.0&nbsp;&nbsp;  |
-
+| &nbsp;&nbsp;Summe&nbsp;&nbsp;   | &nbsp;&nbsp;671.5&nbsp;&nbsp; |
 

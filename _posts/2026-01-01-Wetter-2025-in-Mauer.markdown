@@ -262,7 +262,7 @@ Die Tageshöchstwerte klettern über 30 °C
 | &nbsp;&nbsp;2025-08-20&nbsp;&nbsp; | &nbsp;&nbsp;15.9&nbsp;&nbsp;   | &nbsp;&nbsp;31.4&nbsp;&nbsp;   |
 | &nbsp;&nbsp;2025-08-28&nbsp;&nbsp; | &nbsp;&nbsp;15.3&nbsp;&nbsp;   | &nbsp;&nbsp;32.9&nbsp;&nbsp;   |
 
-### Anzahl der Hitzetage mit über 30 Grad pro Monat 
+### 38 Hitzetage mit über 30 Grad pro Monat 
 
 | &nbsp;&nbsp;Monat&nbsp;&nbsp;   | &nbsp;&nbsp;Anzahl&nbsp;&nbsp;   |
 |---------------------------------|---------------------------------:|
@@ -342,6 +342,7 @@ Die Tageshöchstwerte klettern über 35 °C
 | &nbsp;&nbsp;2025-10&nbsp;&nbsp; | &nbsp;&nbsp;32.0&nbsp;&nbsp;  |
 | &nbsp;&nbsp;2025-11&nbsp;&nbsp; | &nbsp;&nbsp;47.0&nbsp;&nbsp;  |
 | &nbsp;&nbsp;2025-12&nbsp;&nbsp; | &nbsp;&nbsp;24.0&nbsp;&nbsp;  |
+| &nbsp;&nbsp;Summe&nbsp;&nbsp;   | &nbsp;&nbsp;557.9&nbsp;&nbsp; |
 
 Siehe auch: [Niederschläge 2024](/2025/01/01/Regen-2024-in-Mauer.html){:target="_blank"} 
 
