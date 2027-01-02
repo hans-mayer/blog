@@ -3,7 +3,7 @@ layout: post
 title:  Wetter Jahresvergleich im Überblick
 date:   2027-01-02 12:46:00 CET
 last_modified_at: 2027-01-02 12:46:59 CET
-lang: en
+lang: de
 categories: 
 ---
 
