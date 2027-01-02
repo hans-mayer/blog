@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  Wetter Jahresvergleich im Ueberblick
+title:  Wetter Jahresvergleich im Überblick
 date:   2027-01-02 12:46:00 CET
 last_modified_at: 2027-01-02 12:46:59 CET
 lang: en
@@ -18,14 +18,14 @@ Im direkten Vergleich der beiden Jahre zeigt sich ein deutliches Bild: **2026 wa
 | Kennzahl | 2025 | 2026 | Veränderung (2026 vs. 2025) | 
 | ----- | ----- | ----- | ----- | 
 | **Jahresmitteltemperatur** | 11,79 °C | 12,61 °C | **+0,82 °C** | 
-| **Jahresmaximum** | 38,0 °C (03.07.)   | 39,9 °C (05.08.) | **+1,9 °C** | 
-| **Jahresminimum** | \-8,4 °C (19.02.)   | \-7,8 °C (05.01.) | +0,6 °C | 
+| **Jahresmaximum** | 38,0 °C (03.07.)   | 39,9 °C (05.08.)   | **+1,9 °C** | 
+| **Jahresminimum** | \-8,4 °C (19.02.) | \-7,8 °C (05.01.) | +0,6 °C | 
 | **Eistage** (max < 0 °C) | 7 | 18 | **+11 Tage** (längste Serie: 6 vs. 5) | 
 | **Frosttage** (min < 0 °C) | 63 | 56 | \-7 Tage | 
 | **Hitzetage** (max > 30 °C) | 38 | 55 | **+17 Tage** (+45 %) | 
 | **Wüstentage** (max > 35 °C) | 4 | 17 | **+13 Tage** (mehr als vervierfacht) | 
 | **Tropennächte** (min ≥ 20 °C) | 10 | 29 | **+19 Nächte** (fast verdreifacht) | 
-| **Niederschlag (Jahressumme)**    | 557,9 mm | 496,5 mm | **-61,4 mm** (-11 %) | 
+| **Niederschlag (Jahressumme)**   | 557,9 mm | 496,5 mm | **-61,4 mm** (-11 %) | 
 
 ## Die wichtigsten Trends & Unterschiede
 
@@ -42,6 +42,8 @@ Im direkten Vergleich der beiden Jahre zeigt sich ein deutliches Bild: **2026 wa
 ## Quellen
 
 * [Wetter 2025 in Wien Mauer (hans mayer's weblog)](https://blog.mayer.tv/2026/01/01/Wetter-2025-in-Mauer.html)
+
 * [Wetter 2026 in Wien Mauer (hans mayer's weblog)](https://blog.mayer.tv/2027/01/01/Wetter-2026-in-Mauer.html)
+
 
 
